@@ -1,0 +1,11 @@
+name: aca-spring-app
+metadata:
+  template: aca-spring-app@0.0.1
+services:
+  web:
+    project: .
+    language: java
+    host: containerapp
+    docker:
+      path: ./Dockerfile
+      context: .
