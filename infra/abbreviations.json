@@ -1,0 +1,7 @@
+{
+  "resourcesResourceGroups": "rg-",
+  "containerRegistryRegistries": "acr",
+  "appManagedEnvironments": "cae-",
+  "appContainerApps": "ca-",
+  "operationalInsightsWorkspaces": "log-"
+}
